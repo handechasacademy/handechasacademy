@@ -1,4 +1,12 @@
-## Hi there. My GitHub username has changed. Please visit my active profile and latest projects at github.com/handecodes. Sorry for the inconvenience 👋
+# Hi there! 👋
+
+### 📢 My GitHub profile has moved!
+I have updated my professional username for branding purposes. 
+
+Please visit my active profile, see my latest repositories, and check out what I'm working on here:
+👉 **[github.com/handecodes](https://github.com/handecodes)**
+
+Thank you for visiting!
 
 <!--
 **handechasacademy/handechasacademy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
